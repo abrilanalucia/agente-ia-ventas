@@ -45,3 +45,11 @@ Send a POST request to `/chat`:
 }
 ```
 The agent will respond with the price using the tool. To continue the conversation, include the returned `session_id` in the next request.
+
+## Screenshots
+
+### API Documentation (Swagger UI)
+![API Docs](screenshot.png)
+
+### Agent Chat (Booking Confirmation)
+![Chat Response](screenshot2.png)

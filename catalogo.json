@@ -1,0 +1,12 @@
+{
+  "servicios": [
+    {"nombre": "Consulta General", "precio": 30, "duracion_minutos": 30},
+    {"nombre": "Limpieza Dental", "precio": 50, "duracion_minutos": 45},
+    {"nombre": "Blanqueamiento", "precio": 120, "duracion_minutos": 60}
+  ],
+  "horarios_disponibles": [
+    {"fecha": "2024-05-20", "hora": "10:00"},
+    {"fecha": "2024-05-20", "hora": "15:00"},
+    {"fecha": "2024-05-21", "hora": "09:00"}
+  ]
+}
